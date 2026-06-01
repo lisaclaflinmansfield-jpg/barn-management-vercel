@@ -48,3 +48,41 @@ A task is done when:
 3. /review passes
 4. Tests pass (if any exist)
 5. Changes committed via /commit
+
+---
+
+## Autonomous Build Rules
+
+### Before you pick up a task
+1. Read PRD.md to understand what this project is.
+2. Read spec/plan.md for the current implementation plan.
+3. Read PROGRESS.md to find the next unchecked task.
+
+### While you work
+- Implement one task at a time. Do not skip ahead.
+- Write small, focused commits with clear messages.
+- Run `npm run pre-commit` before every commit. If it fails, fix the issue before trying again.
+- Update PROGRESS.md as you complete each task.
+
+### Hard rules — do not bypass
+- NEVER commit code that fails tests, linting, or type-checking.
+- NEVER skip the pre-commit check with `--no-verify` or similar.
+- NEVER commit anything that looks like a secret (API keys, passwords, tokens).
+- NEVER deploy to production without explicit approval from me.
+- NEVER install packages without asking me first.
+
+### When to stop and ask
+- The task requires a design or UX judgment call.
+- You would need to change the architecture to finish the task.
+- The task is out of scope for PRD.md or spec/plan.md.
+- Something feels unsafe or irreversible.
+- A test keeps failing after 2–3 honest attempts to fix it.
+- You are unsure which of two approaches to take.
+
+### Definition of done (autonomous)
+- [ ] The feature behaves as described in PRD.md.
+- [ ] All tests pass (`npm test`).
+- [ ] Type-check passes (`npm run type-check`).
+- [ ] Lint passes (`npm run lint`).
+- [ ] No console errors in the browser.
+- [ ] PROGRESS.md is updated to reflect completion.
