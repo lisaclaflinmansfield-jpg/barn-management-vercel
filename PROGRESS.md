@@ -1,9 +1,14 @@
 # Build Progress — Barn Management App
 
-_Updated: 2026-06-01_
+_Updated: 2026-06-08_
 
 ## Phase 1: Foundation
 - [ ] Step 1: Initialize Next.js + Tailwind + Supabase, deploy skeleton to Vercel
+  - [x] Next.js 16 + Tailwind v4 + TypeScript initialized
+  - [x] Supabase packages installed (`@supabase/supabase-js`, `@supabase/ssr`)
+  - [x] Supabase browser + server client utilities created (`src/lib/supabase/`)
+  - [x] Skeleton home page — lint, type-check, build all pass
+  - [ ] **Needs you:** Connect repo to Vercel and deploy (requires your Vercel account)
 - [ ] Step 2: Set up Supabase tables, auth, and RLS security policies
 - [ ] Step 3: Build login page and protected routes (trainer session)
 - [ ] Step 4: Build client + horse management (CRUD pages)
